@@ -21,9 +21,6 @@
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1"
   },
-  "peerDependenciesMeta": {
-    "@deepseek-ai/cordis": { "optional": true }
-  },
   "scripts": {
     "test": "node --test test/*.test.js"
   },
@@ -41,5 +38,8 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
+  },
+  "dependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
   }
 }
