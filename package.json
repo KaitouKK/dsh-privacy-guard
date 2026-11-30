@@ -15,7 +15,14 @@
     "README.md"
   ],
   "engines": {
-    "node": ">=20"
+    "node": "^22.19 || >=24",
+    "dsh": ">=0.2.0-rc.2"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": { "optional": true }
   },
   "scripts": {
     "test": "node --test test/*.test.js"
